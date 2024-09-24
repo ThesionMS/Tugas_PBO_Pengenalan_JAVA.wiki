@@ -96,28 +96,6 @@ for baris in range(5):
 pada code diatas akan menghasilkan output seperti berikut :
 
 ![image](https://user-images.githubusercontent.com/87255839/199244010-b5daca8f-ccf6-4ada-abd9-de05bc3a3887.png)
-```python
-string = ""
-bar = 1
-
-x = int(input("Masukkan angka :"))
-
-# Looping Baris
-while bar <= x:
-	kol = bar
-
-	# Looping Kolom
-	while kol > 0:
-		string = string + " * "
-		kol = kol - 1
-		
-	string = string + "\n"
-	bar = bar + 1
-print (string)
-```
-pada code diatas akan menghasilkan output seperti berikut :
-
-![image](https://user-images.githubusercontent.com/87255839/199244438-22b25894-abea-4737-8de3-5dd0af947f32.png)
 
 # Break & Continue
 
