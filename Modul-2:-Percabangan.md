@@ -262,16 +262,43 @@ print("Program telah selesai dijalankan")
 
 Cara kerja percabangan bersarang (_nested conditional_) tetap sama dengan semua jenis percabangan yang telah dijelaskan sebelumnya. Perbedaannya hanya terletak pada tempatnya yang berada di dalam percabangan lain.
 
-# Soal Pemanasan 
+```java
+import java.util.Scanner; // Mengimpor kelas Scanner untuk membaca input dari pengguna
 
-Bagus akan segera mengikuti UAS mata kuliah Algoritma Pemograman, tapi dia sedang sakit dan khawatir tidak akan memperoleh hasil Ujian yang memuaskan. Pembobotan nilai pada UAS diatur sebagai berikut :
+public class NilaiMahasiswa { // Mendefinisikan kelas dengan nama NilaiMahasiswa
+    public static void main(String[] args) { // Metode utama yang akan dijalankan saat program dieksekusi
+        Scanner scanner = new Scanner(System.in); // Membuat objek Scanner untuk membaca input dari konsol
+        
+        System.out.print("Masukkan Nilai Mahasiswa: "); // Menampilkan pesan untuk meminta input nilai mahasiswa
+        int nilai = scanner.nextInt(); // Membaca input dari pengguna dan menyimpannya dalam variabel 'nilai'
 
-1. UTS memiliki bobot 35%
-2. UAS memiliki bobot 35%
-3. Tugas Harian memiliki bobot 10%
-4. Tugas Besar memiliki bobot 20%
+        // Memeriksa nilai untuk menentukan predikat
+        if (nilai > 80 && nilai <= 100) { 
+            System.out.println("Predikat A"); // Menampilkan "Predikat A" jika kondisi terpenuhi
+            
+            // Memeriksa nilai spesifik untuk memberikan pesan tambahan
+            if (nilai == 100) {
+                System.out.println("Selamat! Mahasiswa mendapatkan nilai sempurna!"); // Pesan untuk nilai sempurna
+            } else if (nilai == 99) {
+                System.out.println("Selamat! Nilai mahasiswa nyaris sempurna!"); // Pesan untuk nilai nyaris sempurna
+            } else {
+                System.out.println("Selamat!"); // Pesan umum untuk nilai di atas 80
+            }
+        } else if (nilai > 70 && nilai <= 80) {
+            System.out.println("Predikat B"); // Menampilkan "Predikat B" jika kondisi terpenuhi
+        } else if (nilai > 60 && nilai <= 70) {
+            System.out.println("Predikat C"); // Menampilkan "Predikat C" jika kondisi terpenuhi
+        } else if (nilai > 50 && nilai <= 60) {
+            System.out.println("Predikat D"); // Menampilkan "Predikat D" jika kondisi terpenuhi
+        } else if (nilai >= 0 && nilai <= 50) {
+            System.out.println("Predikat E"); // Menampilkan "Predikat E" jika kondisi terpenuhi
+        } else {
+            System.out.println("Nilai tidak valid"); // Menampilkan pesan jika nilai tidak valid
+        }
+        
+        System.out.println("Program telah selesai dijalankan"); // Menampilkan pesan bahwa program telah selesai
+        scanner.close(); // Menutup objek Scanner untuk membebaskan sumber daya
+    }
+}
 
-Sebagai mahasiswa ambis Bagus ingin mendapat nilai indeks A pada matakuliah ini, Jika ia sudah mengetahui aspek penilaian mata kuliah ini. Jika minimal yang dibutuhkan untuk mencapai indeks *A adalah 75*. bantulah Bagus agar mendapat nilai A dan tentukanlah berapa nilai UAS minimal yang ia perlukan untuk mendapatkan indeks nilai A dengan pembulatan dalam 2 desimal!
-
-_Keterangan_
-Jangan sampai input melebihi dari angka 100 karena secara logika nilai UAS tidak ada yang melebihi angka 100
+```
