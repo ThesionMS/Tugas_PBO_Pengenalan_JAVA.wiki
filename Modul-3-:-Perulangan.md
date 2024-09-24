@@ -88,8 +88,6 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 # Statement While 
 
-### Bentuk umum statement While : 
-
 ***Contoh Penggunaan Statement While***
 
 ***Python***
