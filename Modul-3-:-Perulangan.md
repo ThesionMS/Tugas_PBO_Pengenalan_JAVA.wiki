@@ -27,7 +27,7 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 ![image](https://user-images.githubusercontent.com/87255839/199231427-6be4b49c-eea1-44f5-8ce9-b68dd1296be5.png)
 
-## Penggunaan for untuk list: 
+## Penggunaan for untuk list
 
 ***Python***
 ```python
