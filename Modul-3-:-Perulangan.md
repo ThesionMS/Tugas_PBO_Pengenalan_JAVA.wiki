@@ -7,10 +7,6 @@
 
 # Statement For 
 
-`for` **di Python** adalah syntax yang digunakan untuk melakukan perulangan berdasarkan interval yang ditentukan pengguna. Perulangan for pada bahasa pemrograman Python mempunyai kelebihan yang tidak hanya berdasarkan range bilangan, juga termasuk perulangan terhadap item suatu urutan (list atau string).
-
-### Bentuk umum statement for : 
-
 ***Python***
 ```python
 for i in range (1,10):
