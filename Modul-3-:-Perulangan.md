@@ -68,9 +68,9 @@ while (1 + 2 == 3):
 ```java
 public class Main {
     public static void main(String[] args) {
-        while (1 + 2 == 3 && count < 5) {
+        // Infinite loop because 1 + 2 == 3 is always true
+        while (1 + 2 == 3) {
             System.out.println("Halo dunia!");
-            count++;
         }
     }
 }
