@@ -108,6 +108,29 @@ else:
     print("Predikat Bukan A")
 print("Program telah selesai dijalankan")
 `````````
+```java
+// Percabangan 'If-Else'
+import java.util.Scanner; // Mengimpor kelas Scanner untuk membaca input dari pengguna
+
+public class NilaiMahasiswa { // Mendefinisikan kelas dengan nama NilaiMahasiswa
+    public static void main(String[] args) { // Metode utama yang akan dijalankan saat program dieksekusi
+        Scanner scanner = new Scanner(System.in); // Membuat objek Scanner untuk membaca input dari konsol
+        
+        System.out.print("Masukkan Nilai Mahasiswa: "); // Menampilkan pesan untuk meminta input nilai mahasiswa
+        int nilai = scanner.nextInt(); // Membaca input dari pengguna dan menyimpannya dalam variabel 'nilai'
+
+        // Memeriksa apakah nilai lebih besar dari 80
+        if (nilai > 80) { 
+            System.out.println("Predikat A"); // Menampilkan "Predikat A" jika kondisi terpenuhi
+        } else {
+            System.out.println("Predikat Bukan A"); // Menampilkan "Predikat Bukan A" jika kondisi tidak terpenuhi
+        }
+        
+        System.out.println("Program telah selesai dijalankan"); // Menampilkan pesan bahwa program telah selesai
+        scanner.close(); // Menutup objek Scanner untuk membebaskan sumber daya
+    }
+}
+```
 
 Dari contoh di atas, bisa disimpulkan bahwa cara kerja dari percabangan 'If-Else' adalah sebagai berikut:
 * Jika kondisi pada `if` bernilai `True`, maka **perintah di dalam `if` tersebut akan dieksekusi**.
