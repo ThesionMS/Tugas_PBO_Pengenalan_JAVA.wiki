@@ -58,8 +58,6 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 # Statement While 
 
-***Contoh Penggunaan Statement While***
-
 ***Python***
 ```python
 while (1 + 2 == 3):
@@ -106,11 +104,6 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 
 # Nested Loop
-
-Nested loops merupakan perulangan di dalam perulangan. 
-Nested loop dapat menggunakan while, for, maupun kombinasi keduanya
-
-***Contoh Penggunaan Nested Loop***
 
 ```python
 for baris in range(5):
