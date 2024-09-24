@@ -69,7 +69,7 @@ if nilai > 80:
 print("Program telah selesai dijalankan")
 ````````
 
-'''java
+```java
 // Percabangan 'If'
 import java.util.Scanner; // Mengimpor kelas Scanner untuk membaca input dari pengguna
 
@@ -89,7 +89,7 @@ public class NilaiMahasiswa { // Mendefinisikan kelas dengan nama NilaiMahasiswa
         scanner.close(); // Menutup objek Scanner untuk membebaskan sumber daya
     }
 }
-'''
+```
 
 Perhatikan bahwa dari contoh di atas, maka dapat disimpulkan bahwa cara kerja dari percabangan `if` adalah sebagai berikut:
 * Jika kondisi pada `if` bernilai `True`, maka perintah di dalamnya **akan dieksekusi**.
