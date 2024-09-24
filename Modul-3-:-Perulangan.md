@@ -60,25 +60,6 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 ***Python***
 ```python
-while (1 + 2 == 3):
-  print('Halo dunia!')
-```
-
-***Java***
-```java
-public class Main {
-    public static void main(String[] args) {
-        // Infinite loop because 1 + 2 == 3 is always true
-        while (1 + 2 == 3) {
-            System.out.println("Halo dunia!");
-        }
-    }
-}
-```
-***Contoh Penggunaan Statement While Lainnya***
-
-***Python***
-```python
 i = 1
 
 while i <= 5:
