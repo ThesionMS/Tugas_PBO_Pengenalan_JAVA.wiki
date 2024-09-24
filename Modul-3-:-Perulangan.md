@@ -260,51 +260,6 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 ![image](https://user-images.githubusercontent.com/87255839/199246809-2ac9393c-6df6-466e-9eef-343d5f466ad5.png)
 
-# Soal Pemanasan (Week 1)
-
-Buatlah program perulangan yang bisa menghasilkan output deret fibonnaci seperti contoh dibawah : 
-
-![image](https://user-images.githubusercontent.com/87255839/199365505-91471d1a-8992-461e-a2a0-3a13f5d75e0a.png)
-
-# Soal Pemanasan 1 (Week 2)
-
-Buatlah sebuah program untuk menentukan apakah suatu bilangan $N$ merupakan bilangan prima atau bilangan bukan prima. Jika $N$ bilangan prima, cetak "bilangan prima". Apabila $N$ bukan prima, maka cetak "bukan bilangan prima".
-
-_Catatan: Gunakan statement break atau continue untuk melakukan optimasi pada program_
-
-# Soal Pemanasan 2 (Week 2)
-
-Anya merupakan anak yang dapat membaca pikiran orang lain dan memiliki rasa penasaran tinggi. Suatu hari, Anya menemukan koper ayahnya yang seorang mata-mata dan berhasil membobol passwordnya (karena Anya bisa membaca pikiran). Di dalam koper tersebut, terdapat sebuah kertas yang berisi satu **kalimat acak** (terdiri dari huruf kecil dan boleh terdapat spasi) sepanjang 30 karakter. Di dalam kalimat acak tersebut, terdapat **pesan rahasia** yang tersembunyi dengan aturan sebagai berikut:
-
-1. Pesan rahasia dibaca dari kiri ke kanan dari kalimat acak
-2. Urutan huruf pada pesan rahasia masih tetap (sesuai urutan pesan aslinya).
-3. Posisi setiap huruf pada pesan rahasia tidak selalu bersebelahan.
-
-Contoh: Terdapat kalimat acak "akfsadmftu akklce5aqnfftgsjiankrk laart", di dalam kalimat tersebut terdapat pesan rahasia "kamu cantik". Buktinya adalah "a**k**fs**a**d**m**ft**u** akkl**c**e5**a**q**n**ff**t**gsj**i**an**k**rk laart".
-
-Karena Anya hanya bisa membaca kalimat "kamu wibu", tentukan apakah terdapat kalimat "kamu wibu" yang tersimpan secara rahasia di dalam kalimat acak tersebut. Kalimat acak ditentukan oleh user.
-
-_Catatan: Gunakan statement break atau continue untuk melakukan optimasi pada program_
-
-### Input Sample 1
-``````
-ajduenai ksldk jfhsgeha flkahe
-``````
-
-### Output Sample 1
-``````
-Males ah pengen kacang
-``````
-
-### Input Sample 2
-``````
-skradhm auhjl hwja jihbau dhn
-``````
-
-### Output Sample 2
-``````
-Yee ada pesan rahasianya!
-``````
 
 
 
