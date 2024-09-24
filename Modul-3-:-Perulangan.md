@@ -1,5 +1,4 @@
 # Daftar Isi
-* Definisi Perulangan 
 * Statement For 
 * Statement While
 * Nested Loop 
