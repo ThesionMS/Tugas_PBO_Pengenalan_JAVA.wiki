@@ -201,6 +201,37 @@ Dari program di atas, dapat disimpulkan bahwa cara kerja percabangan 'If-Elif-El
 * Jika kondisi dalam `elif` bernilai `True`, maka perintah di dalamnya akan dieksekusi. Apabila bernilai `False`, maka _sequence_ selanjutnya akan dijalankan (apabila sequence selanjutnya adalah `elif` juga, maka ulangi langkah yang sama untuk `elif` tersebut).
 * Apabila statement `else` ditambahkan di akhir, maka perintah di dalamnya akan dieksekusi ketika semua kondisi di dalam `if` dan `elif` sudah diperiksa dan semuanya bernilai `False`.
 
+```java
+import java.util.Scanner; // Mengimpor kelas Scanner untuk membaca input dari pengguna
+
+public class NilaiMahasiswa { // Mendefinisikan kelas dengan nama NilaiMahasiswa
+    public static void main(String[] args) { // Metode utama yang akan dijalankan saat program dieksekusi
+        Scanner scanner = new Scanner(System.in); // Membuat objek Scanner untuk membaca input dari konsol
+        
+        System.out.print("Masukkan Nilai Mahasiswa: "); // Menampilkan pesan untuk meminta input nilai mahasiswa
+        int nilai = scanner.nextInt(); // Membaca input dari pengguna dan menyimpannya dalam variabel 'nilai'
+
+        // Memeriksa nilai untuk menentukan predikat
+        if (nilai > 80 && nilai <= 100) { 
+            System.out.println("Predikat A"); // Menampilkan "Predikat A" jika kondisi terpenuhi
+        } else if (nilai > 70 && nilai <= 80) {
+            System.out.println("Predikat B"); // Menampilkan "Predikat B" jika kondisi terpenuhi
+        } else if (nilai > 60 && nilai <= 70) {
+            System.out.println("Predikat C"); // Menampilkan "Predikat C" jika kondisi terpenuhi
+        } else if (nilai > 50 && nilai <= 60) {
+            System.out.println("Predikat D"); // Menampilkan "Predikat D" jika kondisi terpenuhi
+        } else if (nilai >= 0 && nilai <= 50) {
+            System.out.println("Predikat E"); // Menampilkan "Predikat E" jika kondisi terpenuhi
+        } else {
+            System.out.println("Nilai tidak valid"); // Menampilkan pesan jika nilai tidak valid
+        }
+        
+        System.out.println("Program telah selesai dijalankan"); // Menampilkan pesan bahwa program telah selesai
+        scanner.close(); // Menutup objek Scanner untuk membebaskan sumber daya
+    }
+}
+```
+
 ## Percabangan Bersarang (_Nested Conditional_)
 
 **Percabangan bersarang** (_nested conditional_) adalah kasus ketika ada percabangan di dalam suatu percabangan. Kasus ini akan terjadi apabila terdapat percabangan lain di dalam perintah dari suatu percabangan. Agar lebih jelas, perhatikan kode program di bawah ini:
