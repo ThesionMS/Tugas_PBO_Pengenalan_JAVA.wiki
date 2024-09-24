@@ -86,6 +86,7 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 # Nested Loop
 
+***Python***
 ```python
 for baris in range(5):
   for kolom in range(6):
@@ -93,6 +94,24 @@ for baris in range(5):
   else:
     print('')
 ```
+***Java***
+```java
+public class Main {
+    public static void main(String[] args) {
+        // Outer loop for rows
+        for (int baris = 0; baris < 5; baris++) {
+            // Inner loop for columns
+            for (int kolom = 0; kolom < 6; kolom++) {
+                // Print 'o' and a space, but don't move to a new line
+                System.out.print("o ");
+            }
+            // Move to the next line after printing all columns in a row
+            System.out.println();
+        }
+    }
+}
+```
+
 pada code diatas akan menghasilkan output seperti berikut :
 
 ![image](https://user-images.githubusercontent.com/87255839/199244010-b5daca8f-ccf6-4ada-abd9-de05bc3a3887.png)
