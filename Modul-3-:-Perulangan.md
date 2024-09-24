@@ -5,18 +5,6 @@
 * Nested Loop 
 * Break & Continue
 
-# Definisi Perulangan 
-
-Perualangan dalam bahasa pemrograman berfungsi menyuruh komputer melakukan sesuatu secara berulang-ulang. Terdapat dua jenis perualangan dalam bahasa pemrograman python, yaitu perulangan dengan `for` dan `while`.
-
-`Perulangan for` disebut counted loop (perulangan yang terhitung), 
-
-`perulangan while` disebut uncounted loop (perulangan yang tak terhitung). 
-
-Perbedaannya adalah perulangan for biasanya digunakan untuk mengulangi kode yang sudah diketahui banyak perulangannya. Sementara while untuk perulangan yang memiliki syarat dan tidak tentu berapa banyak perulangannya.
-
-![image](https://user-images.githubusercontent.com/87255839/199229520-fdc4fb60-b260-4f38-848a-0aa32060627b.png)
-
 # Statement For 
 
 `for` **di Python** adalah syntax yang digunakan untuk melakukan perulangan berdasarkan interval yang ditentukan pengguna. Perulangan for pada bahasa pemrograman Python mempunyai kelebihan yang tidak hanya berdasarkan range bilangan, juga termasuk perulangan terhadap item suatu urutan (list atau string).
@@ -28,6 +16,18 @@ Perbedaannya adalah perulangan for biasanya digunakan untuk mengulangi kode yang
 for i in range (1,10):
     print(i)
 ```
+
+```java
+public class Main {
+    public static void main(String[] args) {
+        // Loop from 1 to 9
+        for (int i = 1; i < 10; i++) {
+            System.out.println(i); // Print the value of i
+        }
+    }
+}
+```
+
 pada code diatas akan menghasilkan output seperti berikut : 
 
 ![image](https://user-images.githubusercontent.com/87255839/199231427-6be4b49c-eea1-44f5-8ce9-b68dd1296be5.png)
