@@ -11,12 +11,13 @@
 
 ### Bentuk umum statement for : 
 
-***Contoh Penggunaan Statement For***
+***Contoh Penggunaan Statement For Python***
 ```python
 for i in range (1,10):
     print(i)
 ```
 
+***Contoh Penggunaan Statement For Java***
 ```java
 public class Main {
     public static void main(String[] args) {
