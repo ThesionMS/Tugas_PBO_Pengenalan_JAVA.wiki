@@ -136,49 +136,6 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 ![image](https://user-images.githubusercontent.com/87255839/199237837-80f732e5-2a85-4422-bc82-e1d3526de71f.png)
 
-Pada kode program di atas, kita menginstruksikan sistem untuk:
-
-Melakukan perulangan selama variabel `i` kurang dari atau sama dengan 5. Setiap kali iterasi, sistem akan menampilkan nilai dari `i`. Dan yang terakhir, pada setiap iterasi, sistem akan menambahkan nilai `i` dengan angka 1.
-
-Kalian bisa memodifikasi kode program di atas misalkan untuk:
-
-* menampilkan angka kelipatan 3 dari 1 sampai 100
-```python
-i = 3
-while i < 100:
-  print(i)
-  i = i + 3
-```
-* dan sebagainya
-
-## Contoh penggunaan `Statement For` lainnya :
-```python
-a = int(input('Masukkan bilangan ganjil lebih dari 50: '))
-
-while a % 2 != 1 or a <= 50:
-  a = int(input('Salah, masukkan lagi: '))
-
-print('Benar')
-```
-### atau
-```python
-number = 23
-running = True
-while running:
-    guess = int(input('Enter an integer : '))
-    if guess == number:
-        print('Congratulations, you guessed it.')
-        # this causes the while loop to stop
-        running = False
-    elif guess < number:
-        print('No, it is a little higher than that.')
-    else:
-        print('No, it is a little lower than that.')
-else:
-    print('The while loop is over.')
-    # Do anything else you want to do here
-print('Done')
-```
 
 # Nested Loop
 
