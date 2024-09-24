@@ -45,6 +45,38 @@ var = nama_fungsi(parameterAktual1, parameterAktualN) # jika fungsi mengembalika
 nama_fungsi(parameterAktual1, parameterAktual) #Jika fungsi tidak mengembalikan nilai
 ``````
 
+```java
+// Definisi metode di Java
+// Metode ini memiliki tipe pengembalian void jika tidak mengembalikan nilai
+// atau tipe data yang sesuai jika mengembalikan nilai
+public class FunctionExample {
+
+    // Definisi metode dengan dua parameter formal
+    public static int namaFungsi(int parameterFormal1, int parameterFormalN) {
+        // body fungsi / proses
+        // body fungsi / proses
+        // body fungsi / proses
+        
+        // Mengembalikan variabel hasil (opsional, tergantung kebutuhan)
+        return parameterFormal1 + parameterFormalN; // Contoh pengembalian nilai
+    }
+
+    public static void main(String[] args) {
+        // Pemanggilan fungsi dengan menyimpan nilai yang dikembalikan
+        int var = namaFungsi(10, 20); // Menyimpan hasil ke variabel 'var'
+
+        // Pemanggilan fungsi tanpa menyimpan hasil jika fungsi tidak mengembalikan nilai
+        tampilkanPesan(); // Fungsi tidak mengembalikan nilai
+    }
+
+    // Contoh fungsi yang tidak mengembalikan nilai (void)
+    public static void tampilkanPesan() {
+        System.out.println("Fungsi ini tidak mengembalikan nilai.");
+    }
+}
+
+```
+
 Pada format di atas, dapat disimpulkan bahwa aturan dalam pendefinisian fungsi adalah sebagai berikut:
 1. Gunakan statement `def` untuk mendefinisikan fungsi, diikuti dengan nama fungsi.
 2. Setelah nama fungsi, tuliskan daftar nama parameter formal (nama variabel sebagai input fungsi) di dalam tanda kurung. Kemudian, diakhiri dengan tanda titik dua (:).
@@ -69,6 +101,31 @@ def luasSegitiga(alas, tinggi):
 	return result
 `````
 
+```java
+// Kelas utama
+public class TriangleArea {
+
+    // Fungsi untuk menghitung luas segitiga dengan parameter alas dan tinggi
+    public static double luasSegitiga(double alas, double tinggi) {
+        // Menghitung luas segitiga dengan rumus 0.5 * alas * tinggi
+        double result = 0.5 * alas * tinggi;
+        // Mengembalikan hasil perhitungan
+        return result;
+    }
+
+    // Metode utama untuk menjalankan program
+    public static void main(String[] args) {
+        // Contoh penggunaan fungsi luasSegitiga
+        double alas = 10; // Ganti dengan nilai alas
+        double tinggi = 5; // Ganti dengan nilai tinggi
+        // Memanggil fungsi luasSegitiga dan menyimpan hasilnya ke variabel luas
+        double luas = luasSegitiga(alas, tinggi);
+        // Menampilkan hasil perhitungan luas segitiga
+        System.out.println("Luas segitiga adalah: " + luas);
+    }
+}
+```
+
 Pada fungsi tersebut, `return result` memiliki arti bahwa fungsi `luasSegitiga` mengembalikan nilai dari variabel `result` ke program utama. Sehingga ketika memanggil fungsi tersebut, nilai dari variabel `result` perlu disimpan di dalam variabel di program utama seperti berikut:
 
 `````Python
@@ -79,7 +136,27 @@ def luasSegitiga(alas, tinggi):
 hasilLuas = luasSegitiga(10, 10)
 print(f"Luas Segitiga: {hasilLuas}")
 `````
+```java
+// Kelas utama
+public class TriangleArea {
 
+    // Fungsi untuk menghitung luas segitiga dengan parameter alas dan tinggi
+    public static double luasSegitiga(double alas, double tinggi) {
+        // Menghitung luas segitiga dengan rumus 0.5 * alas * tinggi
+        double result = 0.5 * alas * tinggi;
+        // Mengembalikan hasil perhitungan
+        return result;
+    }
+
+    // Metode utama untuk menjalankan program
+    public static void main(String[] args) {
+        // Memanggil fungsi luasSegitiga dengan alas dan tinggi bernilai 10
+        double hasilLuas = luasSegitiga(10, 10);
+        // Menampilkan hasil luas segitiga
+        System.out.println("Luas Segitiga: " + hasilLuas);
+    }
+}
+```
 ## 2.2 Fungsi Tanpa Pengembalian Nilai
 
 Kebalikan dari subbab sebelumnya, fungsi dikatakan **tidak** mengembalikan nilai apabila **tidak** memiliki `return` di dalam badan fungsinya. Dalam bahasa pemrograman lain (seperti C/C++ dan Java), fungsi jenis ini disebut dengan prosedur. Untuk memahami fungsi jenis ini, perhatikan contoh di bawah:
@@ -103,6 +180,27 @@ nilaiMhs3 = int(input("Masukkan nilai ketiga: "))
 predikatMahasiswa(nilaiMhs1, nilaiMhs2, nilaiMhs3)
 `````
 
+```java
+// Kelas utama
+public class TriangleArea {
+
+    // Fungsi untuk menghitung luas segitiga dengan parameter alas dan tinggi
+    public static double luasSegitiga(double alas, double tinggi) {
+        // Menghitung luas segitiga dengan rumus 0.5 * alas * tinggi
+        double result = 0.5 * alas * tinggi;
+        // Mengembalikan hasil perhitungan
+        return result;
+    }
+
+    // Metode utama untuk menjalankan program
+    public static void main(String[] args) {
+        // Memanggil fungsi luasSegitiga dengan alas dan tinggi bernilai 10
+        double hasilLuas = luasSegitiga(10, 10);
+        // Menampilkan hasil luas segitiga
+        System.out.println("Luas Segitiga: " + hasilLuas);
+    }
+}
+```
 Perhatikan bahwa pada kode di atas, fungsi tidak mengembalikan nilai. Maka dari itu, tidak perlu disimpan dalam variabel. Namun, jika tetap memaksakan untuk menyimpannya ke variabel. Maka output yang ditampilkan akan ada dua, yaitu output dari fungsi itu sendiri dan `None`. Output `None` muncul karena fungsi tanpa pengembalian nilai sebenarnya masih mengembalikan nilai. Namun karena tidak ada nilai yang dikembalikan, maka fungsi tersebut mengembalikan nilai `None` (yangmana artinya adalah 'tidak ada').
 
 ## 2.3 Fungsi dengan Parameter dan Tanpa Parameter
@@ -121,7 +219,30 @@ def menuUncleMuthu():
 
 menuUncleMuthu()
 `````
+```java
+// Kelas utama
+public class UncleMuthuMenu {
 
+    // Fungsi untuk menampilkan menu Uncle Muthu
+    public static void menuUncleMuthu() {
+        // Menampilkan judul menu dengan dekorasi garis
+        System.out.println("=======================");
+        System.out.println("Daftar Menu Uncle Muthu");
+        System.out.println("=======================");
+        // Menampilkan daftar menu yang tersedia
+        System.out.println("1. Teh");
+        System.out.println("2. Teh Ice");
+        System.out.println("3. Teh Tarik");
+        System.out.println("4. Milo Ice");
+    }
+
+    // Metode utama untuk menjalankan program
+    public static void main(String[] args) {
+        // Memanggil fungsi untuk menampilkan menu Uncle Muthu
+        menuUncleMuthu();
+    }
+}
+```
 Fungsi di atas menggunakan fungsi tanpa pengembalian nilai. Fungsi tidaklah terbatas hanya di situ, fungsi tanpa parameter juga bisa mengembalikan nilai.
 
 ## 2.4 Fungsi dengan Parameter Wajib dan/atau Opsional
@@ -141,7 +262,40 @@ dataDiri("Ahmad Faisal", 1203210101) # boleh tidak diisi
 dataDiri("Ahmad Faisal", 1203210101, email="example@gmail.com") # boleh diisi
 dataDiri("Ahmad Faisal", 1203210101, kebangsaan="Indonesia", email="example@gmail.com") # posisinya boleh diubah
 `````
+```java
+// Kelas utama untuk menampilkan data diri
+public class DataDiri {
 
+    // Fungsi untuk menampilkan data diri dengan parameter opsional
+    public static void dataDiri(String nama, int nim, String email, String kebangsaan) {
+        // Menampilkan data diri
+        System.out.println("Data Diri:");
+        System.out.println("\tNama\t: " + nama);
+        System.out.println("\tNIM\t: " + nim);
+        System.out.println("\tEmail\t: " + email);
+        System.out.println("\tKebangsaan: " + kebangsaan);
+        System.out.println();
+    }
+
+    // Overload fungsi dataDiri tanpa email dan kebangsaan
+    public static void dataDiri(String nama, int nim) {
+        dataDiri(nama, nim, "Tidak Diisi", "Sunda Empire");
+    }
+
+    // Overload fungsi dataDiri tanpa kebangsaan
+    public static void dataDiri(String nama, int nim, String email) {
+        dataDiri(nama, nim, email, "Sunda Empire");
+    }
+
+    // Metode utama untuk menjalankan program
+    public static void main(String[] args) {
+        // Memanggil fungsi dataDiri dengan berbagai kombinasi parameter
+        dataDiri("Ahmad Faisal", 1203210101); // email dan kebangsaan menggunakan nilai default
+        dataDiri("Ahmad Faisal", 1203210101, "example@gmail.com"); // kebangsaan menggunakan nilai default
+        dataDiri("Ahmad Faisal", 1203210101, "example@gmail.com", "Indonesia"); // semua parameter diisi
+    }
+}
+```
 Pada kode di atas, `nama`, `nim` adalah parameter wajib, sedangkan `email`, dan `kebangsaan` adalah parameter opsional. Perhatikan bahwa:
 1. Parameter opsional boleh tidak diisi.
 2. Apabila parameter opsional diisi, maka wajib menuliskan nama parameter formal yang ingin diisi.
@@ -201,7 +355,29 @@ def power(a, n):
 
 print(f"Hasil dari 5 dipangkatkan 4 adalah {power(5, 4)}")
 `````
+```java
+// Fungsi untuk menghitung pangkat menggunakan rekursi
+public class PowerCalculation {
+    
+    // Fungsi rekursif untuk menghitung a pangkat n
+    public static int power(int a, int n) {
+        // Memeriksa kondisi rekursif
+        if (n > 0) { // recursive case
+            // Mengalikan a dengan hasil dari pemanggilan fungsi power dengan n dikurangi 1
+            return a * power(a, n - 1);
+        } else { // base case
+            // Mengembalikan 1 jika n mencapai 0, sebagai kasus dasar
+            return 1;
+        }
+    }
 
+    // Fungsi utama untuk menjalankan program
+    public static void main(String[] args) {
+        // Mencetak hasil dari 5 dipangkatkan 4 menggunakan fungsi power
+        System.out.println("Hasil dari 5 dipangkatkan 4 adalah " + power(5, 4));
+    }
+}
+```
 # Latihan Soal
 
 ## Problem 1
