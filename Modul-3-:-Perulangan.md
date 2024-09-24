@@ -29,7 +29,7 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 ![image](https://user-images.githubusercontent.com/87255839/199231427-6be4b49c-eea1-44f5-8ce9-b68dd1296be5.png)
 
-### Contoh penggunaan for untuk list dan tuple : 
+### Contoh penggunaan for untuk list: 
 
 ***Python***
 ```python
@@ -55,32 +55,6 @@ public class main{
 pada code diatas akan menghasilkan output seperti berikut :
 
 ![image](https://user-images.githubusercontent.com/87255839/199233392-40bde553-37d9-46a4-99c4-f1458891de32.png)
-
-***Python***
-```python
-tupleBuah = ('Mangga', 'Jeruk', 'Apel', 'Pepaya')
-
-for buah in tupleBuah:
-  print("Saya suka makan", buah)
-```
-***Java***
-```java
-public class main {
-    public static void main(String[] args) {
-        // Declare and initialize an array of strings
-        String[] tupleBuah = {"Mangga", "Jeruk", "Apel", "Pepaya"};
-
-        // Loop through the array and print the message
-        for (String buah : tupleBuah) {
-            System.out.println("Saya suka makan " + buah);
-        }
-    }
-}
-```
-
-pada code diatas akan menghasilkan output seperti berikut :
-
-![image](https://user-images.githubusercontent.com/87255839/199233844-806ae95d-d1e9-44d4-be86-305cb7e3e0fd.png)
 
 # Statement While 
 
