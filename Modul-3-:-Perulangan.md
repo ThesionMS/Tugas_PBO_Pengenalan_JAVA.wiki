@@ -19,7 +19,7 @@ for i in range (1,10):
 
 ***Contoh Penggunaan Statement For Java***
 ```java
-public class Main {
+public class main {
     public static void main(String[] args) {
         // Loop from 1 to 9
         for (int i = 1; i < 10; i++) {
@@ -33,19 +33,6 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 ![image](https://user-images.githubusercontent.com/87255839/199231427-6be4b49c-eea1-44f5-8ce9-b68dd1296be5.png)
 
-Variabel `i` berfungsi untuk menampung indeks, dan fungsi `range()` berfungsi untuk membuat list dengan range dari 0-10. 
-
-***Perulangan `for` juga bisa digunakan untuk string seperti berikut :****
-```python
-for i in ("Anaconda"):
-    print(i)
-```
-pada code diatas akan menghasilkan output seperti berikut :
-
-![image](https://user-images.githubusercontent.com/87255839/199232153-a6bdead4-9160-4781-b7a7-7ad58c8c6888.png)
-
-Seperti definisi nya perulangan for dapat digunakan  terhadap item suatu urutan `list` dan `tuple` 
-
 ### Contoh penggunaan for untuk list dan tuple : 
 
 ```python
@@ -53,6 +40,20 @@ data = ['Ayam', 'Angsa','Burung Puyuh', 'Kalkun', 'Bebek']
 
 for i in data:
    print("Saya punya peliharaan", i)
+```
+
+```java
+public class main{
+    public static void main(String[] args) {
+        // Declare and initialize an array of strings
+        String[] data = {"Ayam", "Angsa", "Burung Puyuh", "Kalkun", "Bebek"};
+
+        // Loop through the array and print the message
+        for (String i : data) {
+            System.out.println("Saya punya peliharaan " + i);
+        }
+    }
+}
 ```
 pada code diatas akan menghasilkan output seperti berikut :
 
@@ -64,20 +65,24 @@ tupleBuah = ('Mangga', 'Jeruk', 'Apel', 'Pepaya')
 for buah in tupleBuah:
   print("Saya suka makan", buah)
 ```
+
+```java
+public class main {
+    public static void main(String[] args) {
+        // Declare and initialize an array of strings
+        String[] tupleBuah = {"Mangga", "Jeruk", "Apel", "Pepaya"};
+
+        // Loop through the array and print the message
+        for (String buah : tupleBuah) {
+            System.out.println("Saya suka makan " + buah);
+        }
+    }
+}
+```
+
 pada code diatas akan menghasilkan output seperti berikut :
 
 ![image](https://user-images.githubusercontent.com/87255839/199233844-806ae95d-d1e9-44d4-be86-305cb7e3e0fd.png)
-
-## Contoh penggunaan `Statement For` lainnya : 
-
-```python
-angka = 5
-for i in range(1, 6):
-    print(angka, 'x', i, '=', angka*i)
-```
-pada code diatas akan menghasilkan output seperti berikut :
-
-![image](https://user-images.githubusercontent.com/87255839/199235239-ed512fef-35b0-4b28-a2c8-8a7a4bb90fb7.png)
 
 # Statement While 
 
