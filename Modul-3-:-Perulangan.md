@@ -91,6 +91,7 @@ pada code diatas akan menghasilkan output seperti berikut :
 ### Bentuk umum statement While : 
 
 ***Contoh Penggunaan Statement While***
+
 ***Python***
 ```python
 while (1 + 2 == 3):
