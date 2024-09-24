@@ -88,14 +88,10 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 # Statement While 
 
-Statement while sangat berkaitan dengan variabel boolean, atau logical statement. Karena penentuan kapan suatu blok kode akan diulang-ulang ditinjau dari `True` or `False` dari suatu pernyataan logika.
-
-Sehingga jika suatu kondisi itu selalu benar, maka perulangannya pun akan selalu di eksekusi.
-
 ### Bentuk umum statement While : 
 
-***Python***
 ***Contoh Penggunaan Statement While***
+***Python***
 ```python
 while (1 + 2 == 3):
   print('Halo dunia!')
@@ -112,6 +108,7 @@ public class Main {
     }
 }
 ```
+***Contoh Penggunaan Statement While Lainnya***
 
 ***Python***
 ```python
