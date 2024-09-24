@@ -11,13 +11,13 @@
 
 ### Bentuk umum statement for : 
 
-***Contoh Penggunaan Statement For Python***
+***Python***
 ```python
 for i in range (1,10):
     print(i)
 ```
 
-***Contoh Penggunaan Statement For Java***
+***Java***
 ```java
 public class main {
     public static void main(String[] args) {
@@ -35,13 +35,14 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 ### Contoh penggunaan for untuk list dan tuple : 
 
+***Python***
 ```python
 data = ['Ayam', 'Angsa','Burung Puyuh', 'Kalkun', 'Bebek']
 
 for i in data:
    print("Saya punya peliharaan", i)
 ```
-
+***Java***
 ```java
 public class main{
     public static void main(String[] args) {
@@ -59,13 +60,14 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 ![image](https://user-images.githubusercontent.com/87255839/199233392-40bde553-37d9-46a4-99c4-f1458891de32.png)
 
+***Python***
 ```python
 tupleBuah = ('Mangga', 'Jeruk', 'Apel', 'Pepaya')
 
 for buah in tupleBuah:
   print("Saya suka makan", buah)
 ```
-
+***Java***
 ```java
 public class main {
     public static void main(String[] args) {
