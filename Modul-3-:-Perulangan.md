@@ -136,9 +136,6 @@ public class main {
     }
 }
 ```
-pada code diatas akan menghasilkan output seperti berikut :
-
-![image](https://user-images.githubusercontent.com/87255839/199245529-5da62c4d-eeb1-4f29-9312-b3c28378da69.png)
 
 ## Statement Continue
 
@@ -164,9 +161,6 @@ public class main {
     }
 }
 ```
-pada code diatas akan menghasilkan output seperti berikut :
-
-![image](https://user-images.githubusercontent.com/87255839/199246809-2ac9393c-6df6-466e-9eef-343d5f466ad5.png)
 
 
 
