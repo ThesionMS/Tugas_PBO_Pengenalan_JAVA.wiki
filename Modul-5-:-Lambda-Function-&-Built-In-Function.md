@@ -149,7 +149,3 @@ print(math.ceil(3.5))
 print(math.floor(3.5))
 print(round(5.1234,2))
 ``````
-
-# Latihan Soal
-Selesaikan soal pada link berikut: [Link Soal](https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/Praktikum%201/Sains_Data_Post_Test_Praktikum_1.pdf) dengan menggunakan fungsi _lambda_ dan _built-in function_. 
-
