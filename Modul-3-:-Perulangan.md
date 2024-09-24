@@ -113,6 +113,7 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 ## Statement Break 
 
+***Python***
 ```python
 print("Contoh break:")
 for i in range(1, 6):
@@ -121,6 +122,7 @@ for i in range(1, 6):
     print("i =", i)
 ```
 
+***Java***
 ```java
 public class main {
     public static void main(String[] args) {
@@ -140,6 +142,7 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 ## Statement Continue
 
+***Python***
 ```python
 for i in range(1, 6):
     if i == 3:
@@ -147,6 +150,7 @@ for i in range(1, 6):
     print("i =", i)
 ```
 
+***Java***
 ```java
 public class main {
     public static void main(String[] args) {
