@@ -17,9 +17,8 @@ for i in range (1,10):
 ```java
 public class main {
     public static void main(String[] args) {
-        // Loop from 1 to 9
         for (int i = 1; i < 10; i++) {
-            System.out.println(i); // Print the value of i
+            System.out.println(i);
         }
     }
 }
@@ -42,10 +41,8 @@ for i in data:
 ```java
 public class main{
     public static void main(String[] args) {
-        // Declare and initialize an array of strings
         String[] data = {"Ayam", "Angsa", "Burung Puyuh", "Kalkun", "Bebek"};
 
-        // Loop through the array and print the message
         for (String i : data) {
             System.out.println("Saya punya peliharaan " + i);
         }
@@ -96,16 +93,12 @@ for baris in range(5):
 ```
 ***Java***
 ```java
-public class Main {
+public class main {
     public static void main(String[] args) {
-        // Outer loop for rows
         for (int baris = 0; baris < 5; baris++) {
-            // Inner loop for columns
             for (int kolom = 0; kolom < 6; kolom++) {
-                // Print 'o' and a space, but don't move to a new line
                 System.out.print("o ");
             }
-            // Move to the next line after printing all columns in a row
             System.out.println();
         }
     }
@@ -120,21 +113,26 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 ## Statement Break 
 
-`Statement break` adalah statement yang digunakan untuk menghentikan (break) perulangan `for` atau `while`. 
-
-`Statement break` memberikan kemampuan baik secara fungsional, efisiensi kode, dan keefektifan dalam menggunakan sumber daya komputasi. 
-
-Penggunaannya dapat dimasukkan dalam conditional statement untuk menghentikan iterasi ketika suatu kondisi terpenuhi.
-
-***Contoh Penggunaan Break***
-
 ```python
-while True:
-    s = input('Enter something : ')
-    if s == 'quit':
-        break
-    print('Length of the string is', len(s))
-print('Done')
+print("Contoh break:")
+for i in range(1, 6):
+    if i == 3:
+        break  # Keluar dari loop ketika i = 3
+    print("i =", i)
+```
+
+```java
+public class main {
+    public static void main(String[] args) {
+        System.out.println("Contoh break:");
+        for (int i = 1; i <= 5; i++) {
+            if (i == 3) {
+                break;  // Keluar dari loop ketika i = 3
+            }
+            System.out.println("i = " + i);
+       }
+    }
+}
 ```
 pada code diatas akan menghasilkan output seperti berikut :
 
@@ -142,20 +140,25 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 ## Statement Continue
 
-Apabila pada perulangan terdapat suatu kondisi yang menjalankan statement continue maka statement berikut yang berada setelah continue tidak akan dieksekusi pada iterasi tersebut, dan perulangan akan dilanjutkan ke iterasi berikutnya.
-
-***Contoh Penggunaan Continue***
-
 ```python
-while True:
-    s = input('Enter something : ')
-    if s == 'quit':
-        print('Terima Kasih')
-        break
-    elif len(s) < 3:
-        print('Too small')
-        continue
-    print('Input Memiliki panjang yang pas')
+for i in range(1, 6):
+    if i == 3:
+        continue  # Lewati iterasi ketika i = 3
+    print("i =", i)
+```
+
+```java
+public class main {
+    public static void main(String[] args) {
+        System.out.println("\nContoh continue:");
+        for (int i = 1; i <= 5; i++) {
+            if (i == 3) {
+                continue;  // Lewati iterasi ketika i = 3
+            }
+            System.out.println("i = " + i);
+        }
+    }
+}
 ```
 pada code diatas akan menghasilkan output seperti berikut :
 
