@@ -38,6 +38,26 @@ Penulisan format percabangan di atas memiliki syarat-syarat berikut:
 2. Penulisan kondisi diakhiri dengan tanda colon `:`.
 3. Statement-statement yang akan dieksekusi oleh suatu kondisi harus diberi indentasi.
 
+''''''
+public class ConditionalExample {
+    public static void main(String[] args) {
+        boolean condition1 = true; // Ganti dengan kondisi yang sesuai
+        boolean condition2 = false; // Ganti dengan kondisi yang sesuai
+        boolean condition3 = false; // Ganti dengan kondisi yang sesuai
+
+        if (condition1) {
+            System.out.println("Statement 1");
+        } else if (condition2) {
+            System.out.println("Statement 2");
+        } else if (condition3) {
+            System.out.println("Statement 3");
+        } else {
+            System.out.println("Statement 4");
+        }
+    }
+}
+''''''
+
 ## Percabangan 'If'
 **Percabangan 'If'** merupakan _single alternative selection_, karena hanya memiliki satu pilihan keputusan. Perhatikan contoh berikut:
 
