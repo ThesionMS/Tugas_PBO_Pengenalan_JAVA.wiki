@@ -38,7 +38,7 @@ Penulisan format percabangan di atas memiliki syarat-syarat berikut:
 2. Penulisan kondisi diakhiri dengan tanda colon `:`.
 3. Statement-statement yang akan dieksekusi oleh suatu kondisi harus diberi indentasi.
 
-''''''
+```java
 public class ConditionalExample {
     public static void main(String[] args) {
         boolean condition1 = true; // Ganti dengan kondisi yang sesuai
@@ -56,7 +56,6 @@ public class ConditionalExample {
         }
     }
 }
-''''''
 
 ## Percabangan 'If'
 **Percabangan 'If'** merupakan _single alternative selection_, karena hanya memiliki satu pilihan keputusan. Perhatikan contoh berikut:
