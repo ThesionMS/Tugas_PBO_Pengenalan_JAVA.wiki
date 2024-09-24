@@ -94,41 +94,45 @@ Sehingga jika suatu kondisi itu selalu benar, maka perulangannya pun akan selalu
 
 ### Bentuk umum statement While : 
 
-```python
-while <kondisi>:
-  # blok kode yang akan diulang-ulang
-```
-
+***Python***
 ***Contoh Penggunaan Statement While***
 ```python
 while (1 + 2 == 3):
   print('Halo dunia!')
 ```
 
-Jika kalian menjalankan kode diatas maka program akan menjalankan perintah print('Halo dunia!') secara terus-menerus.
+***Java***
+```java
+public class Main {
+    public static void main(String[] args) {
+        while (1 + 2 == 3 && count < 5) {
+            System.out.println("Halo dunia!");
+            count++;
+        }
+    }
+}
+```
 
-Kita bisa memaksanya berhenti dengan menekan tombol Ctr + C jika menggunakan CLI, atau dengan cara menekan tombol stop jika menggunakan IDE atau sejenisnya.
-
-### Kenapa perulangan di atas dieksekusi terus menerus?
-
-Karena kita memerintahkan komputer untuk menulis “Hello World” selama satu ditambah dua sama dengan tiga.
-
-Pertanyaannya: apakah satu ditambah dua sama dengan tiga terus-menerus atau tidak?
-
-Jawabannya iya! Oleh karena itu sistem melakukan iterasi tak terbatas.
-
-### Lalu bagaimana caranya agar kita bisa memberhentikan perulangan while?
-
-Caranya gampang, kita buat kondisinya bersifat dinamis (alias bisa berubah-ubah).
-
-Di dalam contoh berikut, kita akan menampilkan angka 1 sampai dengan angka 5 menggunakan perulangan while.
-
+***Python***
 ```python
 i = 1
 
 while i <= 5:
   print(i)
   i += 1
+```
+
+***Java***
+```java
+public class main {
+    public static void main(String[] args) {
+        int i = 1;
+        while (i <= 5) {
+        System.out.println(i);
+        i+=1; /*atau bisa i++ */
+        }
+    }
+}
 ```
 pada code diatas akan menghasilkan output seperti berikut :
 
