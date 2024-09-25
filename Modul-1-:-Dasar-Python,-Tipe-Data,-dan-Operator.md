@@ -7,7 +7,7 @@
 
 # 1.1 Aturan Penulisan Syntax 
 
-## - Penulisan Statement Pada Python 
+## - Penulisan Statement pada Python 
 
 Statement adalah sebuah intruksi atau kalimat perintah yang akan dieksekusi oleh komputer.
 
@@ -25,6 +25,23 @@ print("Halo dunia") ; Nama = "Budi Santoso"
 `````
 
 Tapi menurut beberapa style guide Python, tidak dianjurkan menulis lebih dari satu statement dalam satu baris. Karena akan sulit dibaca.
+
+## - Penulisan Statement pada Java
+```java
+public class HelloWorld {   // Deklarasi kelas bernama HelloWorld
+    // Fungsi utama atau titik awal eksekusi program Java
+    public static void main(String[] args) {
+        // print pesan ke konsol
+        System.out.println("Halo dunia");
+
+        // Mendefinisikan variabel Nama dengan tipe data String dan mengisinya dengan "Budi Santoso"
+        String Nama = "Budi Santoso";
+
+        // print isi variabel Nama ke konsol
+        System.out.println("Nama: " + Nama);
+    }
+}
+```
 
 ## - Penulisan String pada Python
 
