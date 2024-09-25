@@ -53,16 +53,24 @@ _Contoh_ :
 statement = "aku sayang mama"
 teks = 'aku sayang papa'
 `````
+
+## - Penulisan String pada Java
+Deklarasi String
+
+String di Java dituliskan dengan menggunakan tanda petik ganda "", dan String merupakan objek dari kelas java.lang.String. Tidak seperti di Python, Java tidak mendukung penggunaan tanda petik tunggal ' ' untuk mendefinisikan String. Petik tunggal digunakan untuk karakter tunggal (char) di Java.
 ## - Penulisan Case pada python 
 
 Pada syntax Python penulisan case sangat berpengaruh, oleh karena itu syntax Python disebut **_Case Sensitive_**. Case yang dimaksud di sini adalah besar kecilnya huruf pada **_variabel_**.
-
+```
 _Contoh_ :
 
 `````python
 judul = "Aku suka kamu"
 Judul = "Kamu suka dia"
 `````
+
+
+
 
 Pada contoh di atas, variabel `judul` dan `Judul` adalah dua variabel yang berbeda. 
 
@@ -76,7 +84,6 @@ _Contoh_ :
 # ini contoh menggunakan komentar 
 # kalian bisa mengetik apa saja tanpa merusak kode kalian
 `````
-
 # 1.2 Variabel dan tipe data
 
 ## - Variabel 
