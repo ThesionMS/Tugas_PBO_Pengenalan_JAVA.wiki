@@ -27,7 +27,7 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 ![image](https://user-images.githubusercontent.com/87255839/199231427-6be4b49c-eea1-44f5-8ce9-b68dd1296be5.png)
 
-## Penggunaan 'for' untuk list
+## Penggunaan "for" untuk list
 
 ***Python Version***
 ```python
@@ -36,6 +36,7 @@ data = ['Ayam', 'Angsa','Burung Puyuh', 'Kalkun', 'Bebek']
 for i in data:
    print("Saya punya peliharaan", i)
 ```
+
 ***Java Version***
 ```java
 public class main{
@@ -48,6 +49,7 @@ public class main{
     }
 }
 ```
+
 pada code diatas akan menghasilkan output seperti berikut :
 
 ![image](https://user-images.githubusercontent.com/87255839/199233392-40bde553-37d9-46a4-99c4-f1458891de32.png)
@@ -90,6 +92,7 @@ for baris in range(5):
   else:
     print('')
 ```
+
 ***Java Version***
 ```java
 public class main {
