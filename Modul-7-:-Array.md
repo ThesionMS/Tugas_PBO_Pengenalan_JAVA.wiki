@@ -270,9 +270,3 @@ result = np.multiply(arr1, arr2) # array baru dari hasil perkalian setiap elemen
 result = np.divide(arr1, arr2) # array baru dari hasil pembagian setiap elemen yang berkorespondensi dari beberapa array
 result = np.mod(arr1, arr2) # array baru dari hasil modulo setiap elemen yang berkorespondensi dari beberapa array
 `````
-
-Note: Fungsi-fungsi di atas juga berlaku untuk array multidimensi.
-
-## 2.3 Cara Mengakses Elemen pada Array
-
-Data pada `array` dapat diakses dengan cara yang sama sebagaimana halnya `list`.
