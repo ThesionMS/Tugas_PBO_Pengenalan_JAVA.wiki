@@ -6,13 +6,13 @@
 
 # Statement For 
 
-***Python***
+***Python Version***
 ```python
 for i in range (1,10):
     print(i)
 ```
 
-***Java***
+***Java Version***
 ```java
 public class main {
     public static void main(String[] args) {
@@ -29,14 +29,14 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 ## Penggunaan for untuk list
 
-***Python***
+***Python Version***
 ```python
 data = ['Ayam', 'Angsa','Burung Puyuh', 'Kalkun', 'Bebek']
 
 for i in data:
    print("Saya punya peliharaan", i)
 ```
-***Java***
+***Java Version***
 ```java
 public class main{
     public static void main(String[] args) {
@@ -54,7 +54,7 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 # Statement While 
 
-***Python***
+***Python Version***
 ```python
 i = 1
 
@@ -63,7 +63,7 @@ while i <= 5:
   i += 1
 ```
 
-***Java***
+***Java Version***
 ```java
 public class main {
     public static void main(String[] args) {
@@ -82,7 +82,7 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 # Nested Loop
 
-***Python***
+***Python Version***
 ```python
 for baris in range(5):
   for kolom in range(6):
@@ -90,7 +90,7 @@ for baris in range(5):
   else:
     print('')
 ```
-***Java***
+***Java Version***
 ```java
 public class main {
     public static void main(String[] args) {
@@ -112,7 +112,7 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 ## Statement Break 
 
-***Python***
+***Python Version***
 ```python
 print("Contoh break:")
 for i in range(1, 6):
@@ -121,7 +121,7 @@ for i in range(1, 6):
     print("i =", i)
 ```
 
-***Java***
+***Java Version***
 ```java
 public class main {
     public static void main(String[] args) {
@@ -138,7 +138,7 @@ public class main {
 
 ## Statement Continue
 
-***Python***
+***Python Version***
 ```python
 for i in range(1, 6):
     if i == 3:
@@ -146,7 +146,7 @@ for i in range(1, 6):
     print("i =", i)
 ```
 
-***Java***
+***Java Version***
 ```java
 public class main {
     public static void main(String[] args) {
