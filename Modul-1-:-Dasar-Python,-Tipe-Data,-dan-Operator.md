@@ -975,7 +975,22 @@ public class Main {
     }
 }
 ```
+## Operator Ternary pada java
+Operator ternary digunakan untuk operasi if-else dalam satu baris kode.
+Simbol | Contoh | Penjelasan
+-- | -- | --
+`? :` | a ? b : c | Memilih nilai berdasarkan kondisi boolean
+```java
+public class Main {
+    public static void main(String[] args) {
+        int a = 5;
+        int b = 10;
 
+        String hasil = (a > b) ? "a lebih besar" : "b lebih besar";
+        System.out.println(hasil);  // Output: b lebih besar
+    }
+}
+```
 # 1.5 Soal Pemanasan 
 
 Buatlah program menghitung luas dan keliling lingkaran dengan metode input dan menggunakan konsep ketetapan matematika ! 
