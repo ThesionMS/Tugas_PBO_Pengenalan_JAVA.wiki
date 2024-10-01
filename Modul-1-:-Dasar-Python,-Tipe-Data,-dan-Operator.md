@@ -55,10 +55,24 @@ teks = 'aku sayang papa'
 `````
 
 ## - Penulisan String pada Java
-Deklarasi String
 
 String di Java dituliskan dengan menggunakan tanda petik ganda "", dan String merupakan objek dari kelas java.lang.String. Tidak seperti di Python, Java tidak mendukung penggunaan tanda petik tunggal ' ' untuk mendefinisikan String. Petik tunggal digunakan untuk karakter tunggal (char) di Java.
-## - Penulisan Case pada python 
+```java
+public class ContohString {
+    public static void main(String[] args) {
+        // Deklarasi String menggunakan petik ganda
+        String statement = "aku sayang mama";
+        String teks = "aku sayang papa";
+
+        // Mencetak String ke konsol
+        System.out.println(statement);  // Output: aku sayang mama
+        System.out.println(teks);       // Output: aku sayang papa
+    }
+}
+```
+
+
+## - Penulisan Case pada Python 
 
 Pada syntax Python penulisan case sangat berpengaruh, oleh karena itu syntax Python disebut **_Case Sensitive_**. Case yang dimaksud di sini adalah besar kecilnya huruf pada **_variabel_**.
 ```
@@ -68,13 +82,29 @@ _Contoh_ :
 judul = "Aku suka kamu"
 Judul = "Kamu suka dia"
 `````
-
-
-
-
 Pada contoh di atas, variabel `judul` dan `Judul` adalah dua variabel yang berbeda. 
 
-## - Penulisan Komentar 
+## - Penulisan Case pada Java
+Sama seperti Python, Java juga merupakan case-sensitive. Artinya, besar-kecilnya huruf sangat memengaruhi cara Java mengenali variabel, nama metode, nama kelas, dan elemen lainnya. Variabel atau nama yang dituliskan dengan huruf besar dan kecil akan dianggap sebagai entitas yang berbeda.
+_contoh:
+Di Java, penamaan variabel harus konsisten dalam hal kapitalisasi. Misalnya, judul, Judul, dan JUDUL adalah tiga variabel yang berbeda.
+```java
+public class ContohCase {
+    public static void main(String[] args) {
+        // Variabel dengan penulisan huruf kecil
+        String judul = "Aku suka kamu";
+
+        // Variabel berbeda karena ada huruf kapital
+        String Judul = "Kamu suka dia";
+
+        // Mencetak keduanya
+        System.out.println(judul);  // Output: Aku suka kamu
+        System.out.println(Judul);  // Output: Kamu suka dia
+    }
+}
+```
+
+## - Penulisan Komentar pada Python
 
 Cara penulisan komentar pada python adalah dengan cara menuliskan tulisan dengan awalan tanda pagar `#`.
 
@@ -84,6 +114,32 @@ _Contoh_ :
 # ini contoh menggunakan komentar 
 # kalian bisa mengetik apa saja tanpa merusak kode kalian
 `````
+## - Penulisan Komentar pada Java
+* Komentar satu baris ditulis menggunakan tanda //. Segala sesuatu yang ditulis setelah // pada baris tersebut akan diabaikan oleh compiler.
+```java
+// Ini adalah komentar satu baris
+System.out.println("Hello, World!"); // Ini juga komentar satu baris
+```
+* Komentar yang lebih panjang atau lebih dari satu baris bisa ditulis dengan menggunakan tanda /* di awal dan */ di akhir. Semua teks di antara /* dan */ akan diabaikan oleh compiler.
+```java
+/*
+Ini adalah komentar
+yang ditulis dalam beberapa baris di dalam program Java
+*/
+System.out.println("Hello, World!");
+```
+* Komentar dokumentasi menggunakan /** di awal dan */ di akhir. Komentar jenis ini sering digunakan untuk menghasilkan dokumentasi otomatis menggunakan alat seperti Javadoc.
+```java
+/**
+ * Ini adalah komentar dokumentasi
+ * yang menjelaskan apa fungsi ini lakukan.
+ */
+public void contohFungsi() {
+    // Fungsi ini hanya mencetak Hello, World!
+    System.out.println("Hello, World!");
+}
+```
+
 # 1.2 Variabel dan tipe data
 
 ## - Variabel 
@@ -114,6 +170,14 @@ dan akan menghasilkan output
 
 ![image](https://user-images.githubusercontent.com/87255839/194986248-a44668bb-689a-4a61-a7f2-9606366406cf.png)
 
+### > Cara membuat variabel dalam Java
+Di Java, variabel dibuat dengan mendeklarasikan tipe data terlebih dahulu, diikuti oleh nama variabel, dan kemudian bisa diberi nilai menggunakan tanda =. Tidak seperti Python, di Java kamu harus menentukan tipe data variabel saat mendeklarasikannya.
+```java
+// Deklarasi dan inisialisasi variabel
+String teks = "ini string";   // Tipe data String untuk teks
+int angka = 69;               // Tipe data int untuk bilangan bulat
+```
+
 ### > Aturan menulis variabel
 
 - Nama variabel boleh diawali menggunakan huruf atau garis bawah `_`. Contoh: `nama, _nama, namaKu, nama_variabel`
@@ -125,6 +189,18 @@ Yang dimaksud keyword contohnya adalah sebagai berikut:
 `````python
 if, else, while, for, dan masih banyak lagi
 `````
+### > Aturan menulis variabel pada Java
+- Nama variabel harus diawali dengan huruf atau garis bawah `_`.
+Contoh yang benar: `nama, _nama, namaKu, nama_variabel`
+Contoh yang salah: `1nama, @nama`
+- Karakter selanjutnya dapat berupa huruf, garis bawah `_`, atau angka.
+Contoh yang benar: `__nama, n2, nilai1`
+Contoh yang salah: `nama@ku, 1_nilai`
+- Variabel tidak boleh dimulai dengan angka atau simbol.
+Contoh yang benar: `nilai, nilai1`
+Contoh yang salah: `1nilai, !nilai`
+- Nama variabel tidak boleh menggunakan kata kunci (_keyword_) yang sudah ada di Java.
+Contoh kata kunci (_keyword_): `if, else, for, while, public, static, class`, dan masih banyak lagi.
 
 ## - Tipe Data 
 
@@ -251,7 +327,15 @@ biodata = {"nama":"Andi", 'umur':21} #proses inisialisasi variabel biodata
 print(biodata) #proses pencetakan variabel biodata yang berisi tipe data Dictionary
 print(type(biodata)) #fungsi untuk mengecek jenis tipe data. akan tampil <class 'dict'> yang berarti dict adalah tipe data dictionary
 ``````
+## - Tipe Data pada Java
+Berikut ini macam-macam tipe data pada Java:
 
+* `char`: Tipe data karakter, contoh `Z`
+* `int`: angka atau bilangan bulat, contoh `29`
+* `float`: bilangan desimal, contoh `2.1`
+* `double`: bilangan desimal juga, tapi lebih besar kapasitasnya, contoh `2.1`
+* `String`: kumpulan dari karakter yang membentuk teks, contoh `Hello World!`
+* `boolean`: tipe data yang hanya bernilai `true` dan `false`
 ## - Konversi Tipe Data
 
 Meskipun Python telah otomatis mendeteksi tipe data yang tersimpan dalam variabel, tapi ada kalanya kita perlu melakukan konversi tipe data.
@@ -288,6 +372,22 @@ print(c) #output: 5
 * `hex()` untuk mengubah menjadi bilangan Heksadesimal.
 * `oct()` untuk mengubah menjadi bilangan okta.
 
+## - Konversi Tipe Data pada Java
+Pada Java, konversi tipe data atau type casting dilakukan ketika kamu ingin mengubah satu tipe data menjadi tipe data lain. Java adalah bahasa pemrograman statis, artinya setiap variabel harus memiliki tipe data yang ditentukan saat deklarasi. Oleh karena itu, terkadang kita perlu melakukan konversi secara eksplisit.
+
+Java mendukung dua jenis konversi tipe data:
+* Implicit Casting (Widening): Konversi otomatis dari tipe data yang lebih kecil ke tipe data yang lebih besar (misalnya, dari int ke double).
+```java
+int nilaiInt = 42;
+double nilaiDouble = nilaiInt; // Implicit casting: int ke double
+System.out.println("Nilai Double: " + nilaiDouble); // Output: 42.0
+```
+* Explicit Casting (Narrowing): Konversi eksplisit dari tipe data yang lebih besar ke tipe data yang lebih kecil (misalnya, dari double ke int).
+```java
+double nilaiDouble = 42.5;
+int nilaiInt = (int) nilaiDouble; // Explicit casting: double ke int
+System.out.println("Nilai Integer: " + nilaiInt); // Output: 42
+```
 # 1.3 Input dan Output 
 
 Input adalah masukan yang kita berikan ke program. Program akan memprosesnya dan menampilkan hasil outputnya. Input, proses, dan output adalah inti dari semua program komputer.
@@ -307,7 +407,53 @@ Artinya, nilai yang diberikan oleh user akan disimpan ke dalam `nama_variabel`. 
 input_integer = int(input("Masukan nilai : "))
 input_float = float(input("Masukkan nilai: "))
 `````
+## - Cara mengambil input di Java
+Untuk mengambil input dari pengguna, kita perlu menggunakan Scanner dari pustaka java.util.Scanner. Kita bisa mengambil input berupa string, integer, float, atau tipe data lainnya.
+* mengambil input string
+```java
+import java.util.Scanner;  // Impor kelas Scanner
 
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in); // Membuat objek Scanner
+        
+        System.out.print("Masukkan nama: ");
+        String nama = scanner.nextLine();  // Mengambil input string dari user
+        
+        System.out.println("Halo, " + nama);
+    }
+}
+```
+* mengambil input integer
+```java
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Masukkan umur: ");
+        int umur = scanner.nextInt();  // Mengambil input integer dari user
+
+        System.out.println("Umur kamu adalah " + umur);
+    }
+}
+```
+* mengambil input float
+```java
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Masukkan berat badan: ");
+        float beratBadan = scanner.nextFloat();  // Mengambil input float dari user
+
+        System.out.println("Berat badan kamu adalah " + beratBadan + " kg");
+    }
+}
+```
 ## - Cara menampilkan output 
 
 Seperti yang kita sudah ketahui pada contoh-contoh sebelumnya. Untuk menampilkan output teks, kita menggunakan fungsi `print()`. 
@@ -342,7 +488,39 @@ print("Halo aku, %s umurku %d dan berat badanku % kg" % (nama,umur,berat_badan))
 `````
 
 Fungsi `format()` akan menggabungkan isi variabel dengan teks. Tanda `{}` akan otomatis diganti sesuai dengan nilai yang kita inputkan ke variabel nama. Penggabungan teks dan variabel cara lama menggunakan simbol persen `%`. Tanda `%s` untuk tipe data teks, `%d` untuk angka (desimal), dan `%f` untuk bilangan pecahan (format ini mengikuti C style).
+## - Cara menampilkan output pada java
+untuk menampilkan output, Java menggunakan metode System.out.print() dan System.out.println(). Perbedaannya:
+System.out.print(): Menampilkan teks di baris yang sama tanpa pindah ke baris baru.
+System.out.println(): Menampilkan teks dan berpindah ke baris baru.
 
+Output dengan Format di Java
+Java juga memiliki cara untuk menampilkan output dengan format menggunakan printf() atau String.format(). Ini mirip dengan metode format di Python.
+* Menggunakan System.out.printf(): Mirip dengan format C, menggunakan placeholder seperti %s, %d, dan %f.
+```java
+public class Main {
+    public static void main(String[] args) {
+        String nama = "Bagus";
+        int umur = 30;
+        float beratBadan = 79.59f;
+
+        // Menggunakan printf untuk format output
+        System.out.printf("Halo, aku %s. Umurku %d tahun dan berat badanku %.2f kg\n", nama, umur, beratBadan);
+    }
+}
+```
+* Menggunakan String.format(): Menghasilkan string yang terformat tanpa langsung menampilkannya.
+```java
+public class Main {
+    public static void main(String[] args) {
+        String nama = "Bagus";
+        int umur = 30;
+        float beratBadan = 79.59f;
+
+        String output = String.format("Halo, aku %s. Umurku %d tahun dan berat badanku %.2f kg", nama, umur, beratBadan);
+        System.out.println(output);
+    }
+}
+```
 # 1.4 Operator
 
 Operator merupakan simbol-simbol yang digunakan untuk melakukan operasi tertentu.
@@ -420,14 +598,37 @@ menghasilkan output :
 
 ![image](https://user-images.githubusercontent.com/87255839/195068420-696b9545-90b1-41f0-81a3-5a3afe2ebdf2.png)
 
+## Aritmatika pada Java
+Operator yang digunakan untuk operasi matematika seperti penjumlahan, pengurangan, perkalian, pembagian, dan sisa bagi (modulus).
+Operator | Contoh | Deskripsi
+-- | -- | --
+Penjumlahan `+` | a + b | Menjumlahkan nilai dari masing-masing operan atau bilangan
+Pengurangan `-` | a - b | Mengurangi nilai operan di sebelah kiri menggunakan operan di sebelah kanan
+Perkalian `*` | a * b | Mengalikan operan/bilangan
+Pembagian `/` | a / b | Untuk membagi operan di sebelah kiri menggunakan operan di sebelah kanan
+Sisa Bagi `%` | a % b | Mendapatkan sisa pembagian dari operan di sebelah kiri operator ketika dibagi oleh operan di sebelah kanan
 
+```java
+public class Main {
+    public static void main(String[] args) {
+        int a = 10;
+        int b = 3;
+
+        System.out.println("Penjumlahan: " + (a + b));  // Output: 13
+        System.out.println("Pengurangan: " + (a - b));  // Output: 7
+        System.out.println("Perkalian: " + (a * b));    // Output: 30
+        System.out.println("Pembagian: " + (a / b));    // Output: 3
+        System.out.println("Modulus: " + (a % b));      // Output: 1
+    }
+}
+```
 ## 2. Penugasan
 
 Seperti namanya, operator ini digunakan untuk memberikan tugas pada variabel.
 
 Operator | Contoh | Penjelasan
 -- | -- | --
-Sama dengan `=` | a = 1 | Memberikan nilai di kanan ke dalam variabel yang berada di sebelah kiri.
+Sama dengan `=` | a = b | Memberikan nilai di kanan ke dalam variabel yang berada di sebelah kiri.
 Tambah sama dengan `+=` | a += 2 | Memberikan nilai variabel dengan nilai variabel itu sendiri ditambah dengan nilai di sebelah kanan.
 Kurang sama dengan `-=` | a -= 2 | Memberikan nilai variabel dengan nilai variabel itu sendiri dikurangi dengan nilai di sebelah kanan.
 Kali sama dengan `*=` | a *= 2 | Memberikan nilai variabel dengan nilai variabel itu sendiri dikali dengan nilai di sebelah kanan.
@@ -471,6 +672,32 @@ menghasilkan output :
 
 ![image](https://user-images.githubusercontent.com/87255839/195044705-01a75c5c-58e5-4f12-824d-4a66e476806d.png)
 
+## Penugasan pada java
+Seperti namanya, operator ini digunakan untuk memberikan tugas pada variabel.
+
+Operator | Contoh | Penjelasan
+-- | -- | --
+Sama dengan `=` | a = b | Menyimpan nilai.
+Tambah sama dengan `+=` | a += b | Penambahan nilai.
+Kurang sama dengan `-=` | a -= b | Pengurangan nilai.
+Kali sama dengan `*=` | a *= b | Perkalian nilai.
+Bagi sama dengan `/=` | a /= b| Pembagian nilai.
+Sisa bagi sama dengan `%=` | a %= 3 | Modulus nilai
+
+```java
+public class Main {
+    public static void main(String[] args) {
+        int a = 10;
+        int b = 5;
+
+        a += b;  // a = a + b
+        System.out.println(a);  // Output: 15
+
+        a -= b;  // a = a - b
+        System.out.println(a);  // Output: 10
+    }
+}
+```
 ## 3. Perbandingan 
 
 Operator perbandingan (comparison operators) digunakan untuk membandingkan suatu nilai dari masing-masing operan.
@@ -501,6 +728,31 @@ menghasilkan output :
 
 ![image](https://user-images.githubusercontent.com/87255839/195044837-33abae21-5a75-4089-ac3f-1d552ae4af93.png)
 
+## Perbandingan pada java
+Digunakan untuk membandingkan dua nilai. Hasil dari operator ini berupa boolean (true atau false).
+
+Operator | Contoh | Penjelasan
+-- | -- | --
+Sama dengan `==` | a == b | bernilai True Jika masing-masing operan memiliki nilai yang sama, maka kondisi bernilai benar atau True.
+Tidak sama dengan `!=` | a != b | bernilai False Akan menghasilkan nilai kebalikan dari kondisi sebenarnya.
+Lebih besar dari `>` | a > b | bernilai True Jika nilai operan kiri lebih besar dari nilai operan kanan, maka kondisi menjadi benar.
+Lebih kecil dari `<` | a < b | bernilai True Jika nilai operan kiri lebih kecil dari nilai operan kanan, maka kondisi menjadi benar.
+Lebih besar atau sama dengan `>=` | a >= b | bernilai True Jika nilai operan kiri lebih besar dari nilai operan kanan, atau sama, maka kondisi menjadi benar.
+Lebih kecil atau sama dengan `<=` | a <= b | bernilai True Jika nilai operan kiri lebih kecil dari nilai operan kanan, atau sama, maka kondisi menjadi benar.
+
+```java
+public class Main {
+    public static void main(String[] args) {
+        int a = 5;
+        int b = 10;
+
+        System.out.println(a == b);  // Output: false
+        System.out.println(a != b);  // Output: true
+        System.out.println(a > b);   // Output: false
+        System.out.println(a < b);   // Output: true
+    }
+}
+```
 # 4. Logika
 
 Operator logika adalah operator yang sangat penting. Operator ini sangat berkaitan erat dengan operator perbandingan. Dan kedua-duanya juga mengembalikan nilai dengan tipe data yang sama yaitu boolean. 
@@ -527,6 +779,24 @@ menghasilkan output :
 
 ![image](https://user-images.githubusercontent.com/87255839/195052809-e530bedd-3663-4cee-b6c7-6c327c3a3f25.png)
 
+## logika pada java
+Simbol | Tugas | Contoh
+-- | -- | --
+AND `&&` | Mengembalikan True jika dua statement sama-sama benar | `a && b`
+OR `||` | Mengembalikan True jika salah satu statement bernilai benar | ` a || b`
+Negasi `!` | Menegasikan hasil. True menjadi False dan sebaliknya | `!a`
+```java
+public class Main {
+    public static void main(String[] args) {
+        boolean a = true;
+        boolean b = false;
+
+        System.out.println("a && b: " + (a && b));  // Output: false
+        System.out.println("a || b: " + (a || b));  // Output: true
+        System.out.println("!a: " + !a);            // Output: false
+    }
+}
+```
 ## 5. Keanggotaan 
 
 Python adalah bahasa pemrograman yang terbilang unik, ia memiliki operator khusus atau juga sering dinamakan sebagai operator spesial. Dinamakan spesial karena memang operator ini hanya ada di Python dan tidak ada di bahasa pemrograman lainnya.
@@ -684,6 +954,27 @@ print(format(b, '08b'), '<<', format(a, '08b'), '=', format(b << a, '08b'), '\n'
 menghasilkan output :
 
 ![image](https://user-images.githubusercontent.com/87255839/195062284-281eadf8-16cc-40d3-a55e-e3feba2de88e.png)
+
+## Bitwise pada java
+Simbol | Nama | Tugas
+-- | -- | --
+`&` | Bitwise AND | Mengembalikan bit 1 jika dua bit bernilai 1
+`\`| Bitwise OR | Mengembalikan bit 1 jika setidaknya salah satu bit bernilai 1
+`^` | Bitwise XOR | Mengembalikan bit 1 jika hanya jika satu bit saja yang bernilai 1
+`-` | Bitwise NOT | Membalikkan semua bit
+`>>` | Bitwise right shift | Menggeser bit ke kanan dengan mendorong salinan digit sebelah kiri dan membiarkan digit sebalah kanan terlepas
+`<<` | Bitwise left shift | Menggeser bit ke kiri dengan mendorong digit 0 dan membiarkan bit paling kiri terlepas
+```java
+public class Main {
+    public static void main(String[] args) {
+        int a = 5;  // 0101 in binary
+        int b = 3;  // 0011 in binary
+
+        System.out.println("a & b: " + (a & b));  // Output: 1 (0001 in binary)
+        System.out.println("a | b: " + (a | b));  // Output: 7 (0111 in binary)
+    }
+}
+```
 
 # 1.5 Soal Pemanasan 
 
