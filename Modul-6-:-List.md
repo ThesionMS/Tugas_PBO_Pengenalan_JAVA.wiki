@@ -6,6 +6,9 @@ List merupakan salah satu jenis tipe data yang dimiliki oleh python. Berbeda den
 
 Data dalam list dapat digambarkan seperti di atas. Angka dalam kotak adalah elemen-elemen (atau data) yang disimpan oleh list. Untuk mengakses elemen tertentu dalam list, maka setiap elemen memiliki alamat yang disebut dengan `index` yang dimulai dari 0 (dalam positive index). Misalnya, jika kita ingin mengakses index 3, maka kita akan mendapatkan nilai 10. Apabila terdapat $N$ elemen dalam list, maka index akan dimulai dari 0 hingga $N-1$.
 
+## List pada Java
+Di Java, List adalah bagian dari Java Collections Framework yang digunakan untuk menyimpan sekumpulan elemen secara dinamis. Salah satu implementasi yang umum dari List adalah ArrayList.
+
 ## 1.1 Deklarasi List
 Untuk mendeklarasikan atau membuat sebuah list dapat dilakukan dengan cara berikut : 
 `````Python
@@ -49,6 +52,32 @@ Output :
 [0, 2, 4, 6, 8]
 [0, 4, 16, 36, 64]
 ``````
+## Deklarasi list di Java
+Untuk mendeklarasikan List, biasanya kita menggunakan salah satu implementasi seperti ArrayList, LinkedList, dll. Untuk mendeklarasikan atau membuat sebuah list di java dapat dilakukan dengan cara berikut :
+```java
+import java.util.List;
+import java.util.ArrayList;
+
+public class Main {
+    public static void main(String[] args) {
+        // Deklarasi List menggunakan ArrayList
+        List<String> listBuah = new ArrayList<>();
+        
+        // Menambahkan elemen ke dalam List
+        listBuah.add("Apel");
+        listBuah.add("Jeruk");
+        listBuah.add("Pisang");
+        
+        // Menampilkan List
+        System.out.println("List buah: " + listBuah);
+    }
+}
+```
+Output : 
+```
+List buah: [Apel, Jeruk, Pisang]
+```
+
 ## 1.2 Mengakses Data List
 List memiliki sifat seperti string yaitu setiap element atau data di dalam list tersebut memiliki identitas berupa index yang dimulai dari 0. Sehingga dengan menggunakan index kita dapat melakukan pengaksesan data list berdasarkan indexnya seperti contoh di bawah ini : 
 ``````Python
@@ -150,6 +179,51 @@ Output :
 ['a', 2, 'c', 'd', '1', '2', '3']
 ``````
 Dengan begitu data pada index ke - 1 berubah dari 'b' menjadi 2.
+
+## Mengakses Data List di Java
+Data dalam List dapat diakses menggunakan index yang dimulai dari 0 atau juga dapat menggunakan for loop atau for-each loop untuk mengakses setiap elemen. Berikut adalah metode umum yang bisa digunakan:
+
+* ### Menggunakan get(int index)
+
+Metode ini digunakan untuk mengakses elemen di dalam List berdasarkan index. Index di Java dimulai dari 0.
+```java
+import java.util.List;
+import java.util.ArrayList;
+
+public class Main {
+    public static void main(String[] args) {
+        List<String> listBuah = new ArrayList<>();
+        listBuah.add("Apel");
+        listBuah.add("Jeruk");
+        listBuah.add("Pisang");
+
+        // Mengakses elemen berdasarkan index
+        System.out.println("Buah pada index 1: " + listBuah.get(1));
+
+        // Mengakses semua elemen menggunakan for-each loop
+        for (String buah : listBuah) {
+            System.out.println("Buah: " + buah);
+        }
+    }
+}
+```
+* ###  Menggunakan for Loop Biasa
+
+Cara ini menggunakan loop untuk mengakses elemen dalam List berdasarkan indeks.
+```java
+for (int i = 0; i < listBuah.size(); i++) {
+    System.out.println("Buah pada index " + i + ": " + listBuah.get(i));
+}
+```
+* ### Menggunakan for-each Loop
+
+Ini adalah cara yang lebih sederhana untuk mengakses semua elemen dalam List tanpa perlu mengelola indeks.
+```java
+for (String buah : listBuah) {
+    System.out.println(buah);
+}
+```
+
 ## 1.3 Fungsi dan Method dalam List
 List memiliki banyak fungsi atau method yang dapat digunakan untuk melakukan manipulasi terhadap data di dalam list. Berikut merupakan beberapa fungsi yang dimiliki oleh list
 |Fungsi|Penulisan|Deskripsi|
@@ -182,7 +256,18 @@ Output :
 a-b-c-d-1-2-3
 ['a', 'b', 'c', 'd', '1', '2', '3']
 ``````
-
+## Fungsi dan Method dalam List di Java
+Berikut merupakan beberapa fungsi dan method yang dimiliki oleh list di java:
+|Fungsi|Deskripsi|
+|------|---------|
+|`add(E e)`|Menambahkan elemen ke dalam list|
+|`get(int index)`|Mengambil elemen berdasarkan index|
+|`remove(int index)`|Menghapus elemen berdasarkan index|
+|`size()`|Mendapatkan ukuran list (jumlah elemen)|
+|`isEmpty()`|Mengecek apakah list kosong|
+|`contains(Object o)`|Mengecek apakah list berisi elemen tertentu|
+|`clear()`|Menghapus semua elemen dari list|
+|`set(int index, E element)`|Mengganti elemen pada index tertentu|
 # Latihan Soal
 // Buatlah sebuah program yang selalu dapat menerima input bilangan bulat dari user hingga user menginputkan 0. Setelah setiap input, keluarkan output berupa nilai minimum, nilai maksimum, dan rata-rata dari data-data yang telah diinputkan dari user selama program berjalan. Demo program dapat dilihat di bawah ini:
 
