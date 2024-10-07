@@ -20,10 +20,10 @@ lambda arguments : expression
 
 ***Java Version***
 `````Java
-lambda arguments : expression
+parameter -> expression
 `````
 
-1.1 Fungsi Lambda
+## 1.2 Contoh Dari Fungsi Lambda
 
 ***Python Version***
 `````Python
@@ -46,15 +46,19 @@ public class Main {
     }
 }
 `````
+Antarmuka Function<T, R>: Ini adalah antarmuka fungsional generik bawaan di Java, di mana T adalah tipe input, dan R adalah tipe output. Dalam contoh ini, Integer digunakan sebagai tipe input dan output.
 
-Contoh Lainnya Dari Lambda:
 
+## 1.2 Contoh Lainnya Dari Fungsi Lambda
+
+***Python Version***
 `````python
 x = lambda a, b : a * b
 
 print(x(5, 6))
 `````
 
+***Java Version***
 `````java
 import java.util.function.BiFunction;
 
