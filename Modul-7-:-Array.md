@@ -21,6 +21,8 @@ Walaupun serupa, tentu saja terdapat perbedaan antara Array dan List, yaitu
 
 ## 2.1 Deklarasi Array
 
+*** Python ***
+
 `````java
 // cara pertama
 String[] nama;
