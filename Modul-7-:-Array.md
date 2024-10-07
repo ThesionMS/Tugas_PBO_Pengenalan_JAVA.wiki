@@ -75,3 +75,24 @@ public class Main {
   }
 }
 `````
+
+# 2. Multi-Dimensional Arrays
+
+***Python Version***
+`````python
+arr_2d = [
+    [1, 2, 3],
+    [4, 5, 6]
+]
+print(arr_2d)
+`````
+
+***Java Version***
+`````java
+public class Main {
+  public static void main(String[] args) {
+    int[][] myNumbers = { {1, 2, 3, 4}, {5, 6, 7} };
+    System.out.println(myNumbers[1][2]);  
+  }
+}
+`````
