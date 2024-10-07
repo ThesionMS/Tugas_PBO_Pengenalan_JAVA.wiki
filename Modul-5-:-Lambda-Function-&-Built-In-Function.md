@@ -46,7 +46,7 @@ public class Main {
     }
 }
 `````
-Antarmuka Function<T, R>: Ini adalah antarmuka fungsional generik bawaan di Java, di mana T adalah tipe input, dan R adalah tipe output. Dalam contoh ini, Integer digunakan sebagai tipe input dan output.
+Function<T, R>: Ini adalah antarmuka fungsional generik bawaan di Java, di mana T adalah tipe input, dan R adalah tipe output. Dalam contoh ini, Integer digunakan sebagai tipe input dan output.
 
 
 ## 1.2 Contoh Lainnya Dari Fungsi Lambda
